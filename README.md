@@ -1,2 +1,3 @@
 # c7e2-l3b
-Authorized GitHub Bug Bounty research fixture (famhy206)
+
+Docs tweak: control PR without any agent file.
